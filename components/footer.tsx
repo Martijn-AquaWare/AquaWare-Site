@@ -54,7 +54,7 @@ export default function Footer() {
         addressLine2: "Antwerp, Belgium",
       },
       bottom: {
-        copyright: "© 2025 AquaWare. All rights reserved.",
+        copyright: `© ${new Date().getFullYear()} AquaWare. All rights reserved.`,
         privacy: "Privacy Policy",
         terms: "Terms of Service",
       },
@@ -95,7 +95,7 @@ export default function Footer() {
         addressLine2: "Antwerpen, België",
       },
       bottom: {
-        copyright: "© 2025 AquaWare. Alle rechten voorbehouden.",
+        copyright: `© ${new Date().getFullYear()} AquaWare. Alle rechten voorbehouden.`,
         privacy: "Privacybeleid",
         terms: "Servicevoorwaarden",
       },

@@ -821,9 +821,160 @@ export const knowledgeData: KnowledgeItem[] = [
   quote: { en: "", nl: "" },
   tipTitle: { en: "", nl: "" },
   tipContent: { en: "", nl: "" },
-}
+},
+{
+  id: "6",
+  type: "blog",
+  title: {
+    en: "De Rekenkamer over industriële lozingen: we weten te weinig om bij te sturen",
+    nl: "De Rekenkamer over industriële lozingen: we weten te weinig om bij te sturen",
+  },
+  excerpt: {
+    en: `\u201CIndustrial discharges: we know it is a problem. But what exactly is being discharged, by whom, and with what effect \u2014 that picture is largely missing.\u201D`,
+    nl: `\u201CIndustri\u00EBle lozingen: we weten dat het een probleem is. Maar wat er precies geloosd wordt, door wie, en met welk effect \u2014 dat beeld ontbreekt grotendeels.\u201D`,
+  },
+  category: {
+    en: "Water Management",
+    nl: "Waterbeheer",
+  },
+  date: "2026-04-02",
+  readTime: "9 min",
+  image: "",
+  featured: false,
+  content: {
+    en: `
+      <h2 class="mt-6 mb-4 text-foreground text-2xl font-bold">Introduction</h2>
+      <p class="mb-6 text-muted-foreground">In maart 2026 publiceerde de Algemene Rekenkamer het rapport <em>Focus op industriële lozingen</em>. Het is geen politiek pamflet, geen aanklacht, maar een feitelijk onderzoek naar de stand van het Nederlandse toezicht op industriële lozingen op oppervlaktewater. De conclusies zijn nuchter geformuleerd — en juist daardoor des te opmerkelijker.</p>
+      <p class="mb-6 text-muted-foreground">Nederland voldoet niet aan de Europese waterkwaliteitsnormen. Dat is op zich geen nieuws. Maar de Rekenkamer laat iets zien wat minder bekend is: niet alleen de waterkwaliteit zelf schiet tekort, ook het zicht op wat er precies in dat water terechtkomt. Er ontbreekt een totaalplaatje. En zonder dat plaatje is gericht bijsturen bijzonder lastig.</p>
+      <p class="mb-6 text-muted-foreground">Dit artikel vat de belangrijkste bevindingen samen en legt uit waarom een betere informatiepositie de sleutel is voor iedereen die verantwoordelijkheid draagt voor schoner water.</p>
 
+      <figure class="my-6">
+        <img src="/industriele-lozingen-luchtfoto.jpeg" alt="Luchtfoto van de Loosdrechtse Plassen" class="w-full h-auto rounded-xl shadow-md" />
+        <figcaption class="mt-2 text-sm text-muted-foreground">Bron: Unsplash — Luchtfoto van de Loosdrechtse Plassen: Nederlandse oppervlaktewateren die onder druk staan van chemische verontreiniging uit diverse bronnen.</figcaption>
+      </figure>
 
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">KRW 2027: een deadline die eraan komt</h2>
+      <p class="mb-6 text-muted-foreground">Sinds 2000 zijn de Europese lidstaten wettelijk gebonden aan de Kaderrichtlijn Water (KRW). Het doel is helder: alle oppervlaktewateren moeten in goede chemische toestand zijn — uiterlijk in 2027. Die deadline is niet vrijblijvend. Wie niet voldoet, riskeert juridische sancties vanuit de Europese Commissie.</p>
+      <p class="mb-6 text-muted-foreground">De realiteit is weerbarstig. In 2025 voldeed 97% van de Nederlandse oppervlaktewateren niet aan de KRW-normen voor chemische kwaliteit. Het is, aldus de Rekenkamer, onwaarschijnlijk dat Nederland die doelen in 2027 wél haalt.</p>
+      <p class="mb-6 text-muted-foreground">Dat heeft directe maatschappelijke gevolgen. Ongeveer 40% van ons drinkwater is afkomstig van oppervlaktewater — de Rijn, de Maas en het IJsselmeer. De Maas moest de afgelopen jaren meerdere keren worden stilgelegd vanwege te hoge concentraties vervuilende stoffen. Natuur & Milieu schatte in 2025 dat industriële vervuiling Nederland minstens 7 miljard euro per jaar kost.</p>
 
-  
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Stilstand, geen vooruitgang</h2>
+      <p class="mb-6 text-muted-foreground">Om te begrijpen of het beter of slechter gaat met de waterkwaliteit, deed de Rekenkamer iets dat de reguliere rapportages niet doen: ze analyseerde de historische trend van de stofconcentraties zelf, los van de steeds veranderende normen.</p>
+      <p class="mb-6 text-muted-foreground">Voor 15 typisch industriegerelateerde stoffen — waaronder PFAS (PFOS), PAKs, kwik, lood, nikkel en dioxines — werden over de periode 2012–2024 regressieanalyses uitgevoerd op 61 meetpunten in de rijkswateren. Het beeld:</p>
+      <ul class="mb-6 list-disc pl-6 text-muted-foreground">
+        <li>Bij 1 stof zien de meeste meetpunten een positieve trend.</li>
+        <li>Bij 3 stoffen is er op de meeste plekken achteruitgang.</li>
+        <li>Bij 9 stoffen is er stilstand: geen verbetering, maar ook geen verslechtering.</li>
+        <li>Bij 2 stoffen zijn er onvoldoende metingen om conclusies te trekken.</li>
+      </ul>
+      <p class="mb-6 text-muted-foreground">Op bijna alle 61 meetpunten is er bij minimaal één stof een normoverschrijding. Voor kwik geldt dat op de meeste plekken én de concentraties nemen toe. Het is een concreet voorbeeld van een stof waarvoor de trend de verkeerde kant opgaat.</p>
+
+      <figure class="my-6">
+        <img src="/industriele-lozingen-waterzuivering.jpeg" alt="Waterzuiveringsinstallatie bij avondlicht" class="w-full h-auto rounded-xl shadow-md" />
+        <figcaption class="mt-2 text-sm text-muted-foreground">Bron: Shutterstock — Een waterzuiveringsinstallatie bij avondlicht: de schakel tussen industrieel afvalwater en het oppervlaktewater, maar niet ontworpen om alle chemische stoffen te verwijderen.</figcaption>
+      </figure>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Geen totaalplaatje: de kern van het probleem</h2>
+      <p class="mb-6 text-muted-foreground">De meest ingrijpende bevinding van de Rekenkamer is misschien niet de waterkwaliteit zelf — maar het gebrek aan overzicht over de lozingen.</p>
+      <p class="mb-6 text-muted-foreground">Rijkswaterstaat (RWS) beheert de lozingsvergunningen voor circa 720 bedrijven die op rijkswateren lozen, waaronder zo'n 183 grote IPPC-installaties. Maar een centraal datasysteem waarin bedrijven, vergunningen, vergunde hoeveelheden en feitelijke lozingen samenkomen, bestaat niet. De Rekenkamer moest bij haar eigen onderzoek meerdere Excellijsten samenvoegen die onderling niet overeenkwamen.</p>
+      <p class="mb-6 text-muted-foreground">Dit heeft directe consequenties voor toezicht en handhaving:</p>
+      <p class="mb-6 text-muted-foreground"><strong>Vergunningen raken verouderd.</strong> RWS hanteert als norm dat vergunningen elke 4 tot 8 jaar worden herzien. Voor 44% van de IPPC-vergunningen is de datum van de laatste herziening onbekend. Van minimaal 8% staat vast dat ze langer dan 8 jaar geleden zijn beoordeeld. De Europese Commissie startte in 2024 een inbreukprocedure tegen Nederland vanwege het niet periodiek evalueren van vergunningen.</p>
+      <p class="mb-6 text-muted-foreground"><strong>Lozingen zijn nauwelijks zichtbaar in de emissiedata.</strong> Bedrijven zijn verplicht emissies te rapporteren, maar alleen als drempelwaarden worden overschreden. Van de 183 IPPC-bedrijven heeft slechts 17% recente waterlozingen in de emissiedatabase geregistreerd. De andere 83% loost waarschijnlijk wél, maar onder de drempelwaarden — en die kleine lozingen samen tellen nergens op.</p>
+      <p class="mb-6 text-muted-foreground"><strong>Bemonsteringen zijn onvolledig.</strong> RWS neemt monsters bij bedrijven, maar de helft van de bedrijven op de vergunningenlijst is niet terug te vinden in de bemonsteringsdata. Bovendien worden per bedrijf lang niet alle prioritaire stoffen gemeten — alleen wat in de vergunning staat. Wat een bedrijf buiten de vergunning loost, blijft zo buiten beeld.</p>
+      <p class="mb-6 text-muted-foreground"><strong>Inspecties zijn niet aantoonbaar.</strong> RWS werkt met een zaaksysteem (Powerbrowser), maar de datakwaliteit is gebrekkig: regio's vullen het systeem niet uniform in, sommige inspecteurs houden eigen Excelbestanden bij. Bijna de helft van de bedrijven is niet terug te vinden in de toezichtdata. Of zij ook daadwerkelijk niet zijn bezocht, is niet vast te stellen.</p>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Geen verwijt, wel een opgave</h2>
+      <p class="mb-6 text-muted-foreground">De Rekenkamer doet dit onderzoek bewust zonder oordelen of aanbevelingen — dat is kenmerkend voor een focusonderzoek. En dat is terecht. De situatie is niet het gevolg van kwade wil, maar van structurele complexiteit.</p>
+      <p class="mb-6 text-muted-foreground">Het toezicht op industriële lozingen is versnipperd over meerdere overheden: RWS voor de rijkswateren, waterschappen voor de regionale wateren, en provincies en omgevingsdiensten voor de indirecte lozingen. Bedrijven lopen door dit systeem heen — en data-uitwisseling tussen al die partijen is beperkt.</p>
+      <p class="mb-6 text-muted-foreground">RWS zelf voerde in de zomer van 2025 een kritische interne evaluatie uit. Die evaluatie bevestigde het beeld van de Rekenkamer: achterstand in vergunningactualisaties, gebrekkige informatiesystemen, ontbrekende landelijke strategie.</p>
+      <p class="mb-6 text-muted-foreground">Het is ook goed om te beseffen dat het waterbeheer meer omvat dan alleen industriële lozingen. Landbouw, verkeer, afvalwaterzuivering en grensoverschrijdende vervuiling spelen allemaal mee. De chemische kwaliteit van de Rijn die bij Lobith Nederland binnenstroomt, is al voor een deel beïnvloed door activiteiten in Duitsland.</p>
+      <p class="mb-6 text-muted-foreground">Maar juist omdat het probleem zo veelzijdig is, wordt overzicht zo cruciaal.</p>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Wat ontbreekt: overzicht én gestructureerde uitvoering</h2>
+      <p class="mb-6 text-muted-foreground">De Rekenkamer stelt vast dat de minister verantwoordelijk is voor het VTH-stelsel (vergunningverlening, toezicht en handhaving). Dat stelsel werkt het beste als het risicogestuurd en informatiegestuurd is. Dat betekent: weten welke bedrijven wat lozen, welke risico's dat oplevert voor waterlichamen stroomafwaarts, en of het toezicht op die bedrijven op orde is.</p>
+      <p class="mb-6 text-muted-foreground">Maar overzicht alleen is niet genoeg. De Rekenkamer laat zien dat informatie versnipperd is — over systemen, registers en spreadsheets, over regio's en eenheden. Zelfs als die informatie beschikbaar is, wordt ze niet uniform omgezet in actie. Inspecteurs houden eigen lijsten bij. Risicoanalyses sluiten niet aan op vergunningenlijsten. Er is geen landelijk jaarplan, geen gedeelde prioritering.</p>
+      <p class="mb-6 text-muted-foreground">Dat is het tweede gat, naast het informatiegat: het uitvoeringsgat. Weten welke bedrijven risicovol zijn is stap één. Maar dat inzicht moet ook leiden tot een planbare, aantoonbare uitvoeringscyclus — welk bedrijf staat dit jaar gepland, wat is er gedaan, wat is het resultaat, en hoe verhoudt dat zich tot de KRW-doelen stroomafwaarts?</p>
+      <p class="mb-6 text-muted-foreground">Die koppeling — van risicoanalyse naar gestructureerde uitvoering naar aantoonbaar resultaat — ontbreekt nu structureel. En dat is precies de schakel die nodig is om van goede bedoelingen naar daadwerkelijke verbetering te komen.</p>
+      <p class="mb-6 text-muted-foreground">De bevindingen van de Rekenkamer sluiten naadloos aan bij een bredere rode draad die de Rekenkamer zelf signaleert: in 54 eerdere onderzoeken naar toezicht en handhaving bleek gebrekkige informatie-uitwisseling een terugkerend probleem. Maar de oplossing is niet alleen betere data — het is een werkwijze die data omzet in planbare, herhaalbare actie.</p>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Conclusie</h2>
+      <p class="mb-6 text-muted-foreground">Het rapport van de Algemene Rekenkamer tekent een helder maar urgent beeld: Nederland loopt achter op de KRW-doelen, de waterkwaliteit verbetert nauwelijks, en het zicht op industriële lozingen is onvolledig. Niet omdat niemand zijn best doet, maar omdat de informatiepositie van de betrokken overheden simpelweg tekortschiet — en omdat het vertalen van die informatie naar gestructureerde uitvoering geen vanzelfsprekendheid is.</p>
+      <p class="mb-6 text-muted-foreground">De 2027-deadline is dichterbij dan hij lijkt. En de enige manier om in die resterende tijd gericht bij te sturen, is door te weten waar de grootste risico's zitten — en vervolgens gestructureerd en aantoonbaar op te treden. Welke bedrijven verdienen dit jaar prioriteit? Wat is er gedaan, en met welk resultaat? Hoe vertaalt toezicht op individuele lozers zich naar de kwaliteit van het waterlichaam stroomafwaarts?</p>
+      <p class="mb-6 text-muted-foreground">Dat vraagt om meer dan een betere database. Het vraagt om een werkwijze waarbij risicoanalyse, planning en uitvoering met elkaar verbonden zijn — en waarbij elke stap navolgbaar is. Niet als bureaucratisch doel op zich, maar als voorwaarde om te kunnen sturen, verantwoording af te leggen en uiteindelijk resultaat te boeken.</p>
+      <p class="mb-6 text-muted-foreground">Overzicht is de voorwaarde voor actie. Gestructureerde uitvoering is de voorwaarde voor resultaat. Zonder beide blijft de opgave voor schoner water wat het nu is: urgent, erkend — en onvoldoende in beeld.</p>
+
+      <hr class="my-8" />
+      <p class="mb-6 text-muted-foreground italic">Dit artikel is gebaseerd op het rapport "Focus op industriële lozingen" van de Algemene Rekenkamer, gepubliceerd in maart 2026.</p>
+    `,
+    nl: `
+      <h2 class="mt-6 mb-4 text-foreground text-2xl font-bold">Inleiding</h2>
+      <p class="mb-6 text-muted-foreground">In maart 2026 publiceerde de Algemene Rekenkamer het rapport <em>Focus op industriële lozingen</em>. Het is geen politiek pamflet, geen aanklacht, maar een feitelijk onderzoek naar de stand van het Nederlandse toezicht op industriële lozingen op oppervlaktewater. De conclusies zijn nuchter geformuleerd — en juist daardoor des te opmerkelijker.</p>
+      <p class="mb-6 text-muted-foreground">Nederland voldoet niet aan de Europese waterkwaliteitsnormen. Dat is op zich geen nieuws. Maar de Rekenkamer laat iets zien wat minder bekend is: niet alleen de waterkwaliteit zelf schiet tekort, ook het zicht op wat er precies in dat water terechtkomt. Er ontbreekt een totaalplaatje. En zonder dat plaatje is gericht bijsturen bijzonder lastig.</p>
+      <p class="mb-6 text-muted-foreground">Dit artikel vat de belangrijkste bevindingen samen en legt uit waarom een betere informatiepositie de sleutel is voor iedereen die verantwoordelijkheid draagt voor schoner water.</p>
+
+      <figure class="my-6">
+        <img src="/industriele-lozingen-luchtfoto.jpeg" alt="Luchtfoto van de Loosdrechtse Plassen" class="w-full h-auto rounded-xl shadow-md" />
+        <figcaption class="mt-2 text-sm text-muted-foreground">Bron: Unsplash — Luchtfoto van de Loosdrechtse Plassen: Nederlandse oppervlaktewateren die onder druk staan van chemische verontreiniging uit diverse bronnen.</figcaption>
+      </figure>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">KRW 2027: een deadline die eraan komt</h2>
+      <p class="mb-6 text-muted-foreground">Sinds 2000 zijn de Europese lidstaten wettelijk gebonden aan de Kaderrichtlijn Water (KRW). Het doel is helder: alle oppervlaktewateren moeten in goede chemische toestand zijn — uiterlijk in 2027. Die deadline is niet vrijblijvend. Wie niet voldoet, riskeert juridische sancties vanuit de Europese Commissie.</p>
+      <p class="mb-6 text-muted-foreground">De realiteit is weerbarstig. In 2025 voldeed 97% van de Nederlandse oppervlaktewateren niet aan de KRW-normen voor chemische kwaliteit. Het is, aldus de Rekenkamer, onwaarschijnlijk dat Nederland die doelen in 2027 wél haalt.</p>
+      <p class="mb-6 text-muted-foreground">Dat heeft directe maatschappelijke gevolgen. Ongeveer 40% van ons drinkwater is afkomstig van oppervlaktewater — de Rijn, de Maas en het IJsselmeer. De Maas moest de afgelopen jaren meerdere keren worden stilgelegd vanwege te hoge concentraties vervuilende stoffen. Natuur & Milieu schatte in 2025 dat industriële vervuiling Nederland minstens 7 miljard euro per jaar kost.</p>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Stilstand, geen vooruitgang</h2>
+      <p class="mb-6 text-muted-foreground">Om te begrijpen of het beter of slechter gaat met de waterkwaliteit, deed de Rekenkamer iets dat de reguliere rapportages niet doen: ze analyseerde de historische trend van de stofconcentraties zelf, los van de steeds veranderende normen.</p>
+      <p class="mb-6 text-muted-foreground">Voor 15 typisch industriegerelateerde stoffen — waaronder PFAS (PFOS), PAKs, kwik, lood, nikkel en dioxines — werden over de periode 2012–2024 regressieanalyses uitgevoerd op 61 meetpunten in de rijkswateren. Het beeld:</p>
+      <ul class="mb-6 list-disc pl-6 text-muted-foreground">
+        <li>Bij 1 stof zien de meeste meetpunten een positieve trend.</li>
+        <li>Bij 3 stoffen is er op de meeste plekken achteruitgang.</li>
+        <li>Bij 9 stoffen is er stilstand: geen verbetering, maar ook geen verslechtering.</li>
+        <li>Bij 2 stoffen zijn er onvoldoende metingen om conclusies te trekken.</li>
+      </ul>
+      <p class="mb-6 text-muted-foreground">Op bijna alle 61 meetpunten is er bij minimaal één stof een normoverschrijding. Voor kwik geldt dat op de meeste plekken én de concentraties nemen toe. Het is een concreet voorbeeld van een stof waarvoor de trend de verkeerde kant opgaat.</p>
+
+      <figure class="my-6">
+        <img src="/industriele-lozingen-waterzuivering.jpeg" alt="Waterzuiveringsinstallatie bij avondlicht" class="w-full h-auto rounded-xl shadow-md" />
+        <figcaption class="mt-2 text-sm text-muted-foreground">Bron: Shutterstock — Een waterzuiveringsinstallatie bij avondlicht: de schakel tussen industrieel afvalwater en het oppervlaktewater, maar niet ontworpen om alle chemische stoffen te verwijderen.</figcaption>
+      </figure>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Geen totaalplaatje: de kern van het probleem</h2>
+      <p class="mb-6 text-muted-foreground">De meest ingrijpende bevinding van de Rekenkamer is misschien niet de waterkwaliteit zelf — maar het gebrek aan overzicht over de lozingen.</p>
+      <p class="mb-6 text-muted-foreground">Rijkswaterstaat (RWS) beheert de lozingsvergunningen voor circa 720 bedrijven die op rijkswateren lozen, waaronder zo'n 183 grote IPPC-installaties. Maar een centraal datasysteem waarin bedrijven, vergunningen, vergunde hoeveelheden en feitelijke lozingen samenkomen, bestaat niet. De Rekenkamer moest bij haar eigen onderzoek meerdere Excellijsten samenvoegen die onderling niet overeenkwamen.</p>
+      <p class="mb-6 text-muted-foreground">Dit heeft directe consequenties voor toezicht en handhaving:</p>
+      <p class="mb-6 text-muted-foreground"><strong>Vergunningen raken verouderd.</strong> RWS hanteert als norm dat vergunningen elke 4 tot 8 jaar worden herzien. Voor 44% van de IPPC-vergunningen is de datum van de laatste herziening onbekend. Van minimaal 8% staat vast dat ze langer dan 8 jaar geleden zijn beoordeeld. De Europese Commissie startte in 2024 een inbreukprocedure tegen Nederland vanwege het niet periodiek evalueren van vergunningen.</p>
+      <p class="mb-6 text-muted-foreground"><strong>Lozingen zijn nauwelijks zichtbaar in de emissiedata.</strong> Bedrijven zijn verplicht emissies te rapporteren, maar alleen als drempelwaarden worden overschreden. Van de 183 IPPC-bedrijven heeft slechts 17% recente waterlozingen in de emissiedatabase geregistreerd. De andere 83% loost waarschijnlijk wél, maar onder de drempelwaarden — en die kleine lozingen samen tellen nergens op.</p>
+      <p class="mb-6 text-muted-foreground"><strong>Bemonsteringen zijn onvolledig.</strong> RWS neemt monsters bij bedrijven, maar de helft van de bedrijven op de vergunningenlijst is niet terug te vinden in de bemonsteringsdata. Bovendien worden per bedrijf lang niet alle prioritaire stoffen gemeten — alleen wat in de vergunning staat. Wat een bedrijf buiten de vergunning loost, blijft zo buiten beeld.</p>
+      <p class="mb-6 text-muted-foreground"><strong>Inspecties zijn niet aantoonbaar.</strong> RWS werkt met een zaaksysteem (Powerbrowser), maar de datakwaliteit is gebrekkig: regio's vullen het systeem niet uniform in, sommige inspecteurs houden eigen Excelbestanden bij. Bijna de helft van de bedrijven is niet terug te vinden in de toezichtdata. Of zij ook daadwerkelijk niet zijn bezocht, is niet vast te stellen.</p>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Geen verwijt, wel een opgave</h2>
+      <p class="mb-6 text-muted-foreground">De Rekenkamer doet dit onderzoek bewust zonder oordelen of aanbevelingen — dat is kenmerkend voor een focusonderzoek. En dat is terecht. De situatie is niet het gevolg van kwade wil, maar van structurele complexiteit.</p>
+      <p class="mb-6 text-muted-foreground">Het toezicht op industriële lozingen is versnipperd over meerdere overheden: RWS voor de rijkswateren, waterschappen voor de regionale wateren, en provincies en omgevingsdiensten voor de indirecte lozingen. Bedrijven lopen door dit systeem heen — en data-uitwisseling tussen al die partijen is beperkt.</p>
+      <p class="mb-6 text-muted-foreground">RWS zelf voerde in de zomer van 2025 een kritische interne evaluatie uit. Die evaluatie bevestigde het beeld van de Rekenkamer: achterstand in vergunningactualisaties, gebrekkige informatiesystemen, ontbrekende landelijke strategie.</p>
+      <p class="mb-6 text-muted-foreground">Het is ook goed om te beseffen dat het waterbeheer meer omvat dan alleen industriële lozingen. Landbouw, verkeer, afvalwaterzuivering en grensoverschrijdende vervuiling spelen allemaal mee. De chemische kwaliteit van de Rijn die bij Lobith Nederland binnenstroomt, is al voor een deel beïnvloed door activiteiten in Duitsland.</p>
+      <p class="mb-6 text-muted-foreground">Maar juist omdat het probleem zo veelzijdig is, wordt overzicht zo cruciaal.</p>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Wat ontbreekt: overzicht én gestructureerde uitvoering</h2>
+      <p class="mb-6 text-muted-foreground">De Rekenkamer stelt vast dat de minister verantwoordelijk is voor het VTH-stelsel (vergunningverlening, toezicht en handhaving). Dat stelsel werkt het beste als het risicogestuurd en informatiegestuurd is. Dat betekent: weten welke bedrijven wat lozen, welke risico's dat oplevert voor waterlichamen stroomafwaarts, en of het toezicht op die bedrijven op orde is.</p>
+      <p class="mb-6 text-muted-foreground">Maar overzicht alleen is niet genoeg. De Rekenkamer laat zien dat informatie versnipperd is — over systemen, registers en spreadsheets, over regio's en eenheden. Zelfs als die informatie beschikbaar is, wordt ze niet uniform omgezet in actie. Inspecteurs houden eigen lijsten bij. Risicoanalyses sluiten niet aan op vergunningenlijsten. Er is geen landelijk jaarplan, geen gedeelde prioritering.</p>
+      <p class="mb-6 text-muted-foreground">Dat is het tweede gat, naast het informatiegat: het uitvoeringsgat. Weten welke bedrijven risicovol zijn is stap één. Maar dat inzicht moet ook leiden tot een planbare, aantoonbare uitvoeringscyclus — welk bedrijf staat dit jaar gepland, wat is er gedaan, wat is het resultaat, en hoe verhoudt dat zich tot de KRW-doelen stroomafwaarts?</p>
+      <p class="mb-6 text-muted-foreground">Die koppeling — van risicoanalyse naar gestructureerde uitvoering naar aantoonbaar resultaat — ontbreekt nu structureel. En dat is precies de schakel die nodig is om van goede bedoelingen naar daadwerkelijke verbetering te komen.</p>
+      <p class="mb-6 text-muted-foreground">De bevindingen van de Rekenkamer sluiten naadloos aan bij een bredere rode draad die de Rekenkamer zelf signaleert: in 54 eerdere onderzoeken naar toezicht en handhaving bleek gebrekkige informatie-uitwisseling een terugkerend probleem. Maar de oplossing is niet alleen betere data — het is een werkwijze die data omzet in planbare, herhaalbare actie.</p>
+
+      <h2 class="mt-10 mb-4 text-foreground text-2xl font-bold">Conclusie</h2>
+      <p class="mb-6 text-muted-foreground">Het rapport van de Algemene Rekenkamer tekent een helder maar urgent beeld: Nederland loopt achter op de KRW-doelen, de waterkwaliteit verbetert nauwelijks, en het zicht op industriële lozingen is onvolledig. Niet omdat niemand zijn best doet, maar omdat de informatiepositie van de betrokken overheden simpelweg tekortschiet — en omdat het vertalen van die informatie naar gestructureerde uitvoering geen vanzelfsprekendheid is.</p>
+      <p class="mb-6 text-muted-foreground">De 2027-deadline is dichterbij dan hij lijkt. En de enige manier om in die resterende tijd gericht bij te sturen, is door te weten waar de grootste risico's zitten — en vervolgens gestructureerd en aantoonbaar op te treden. Welke bedrijven verdienen dit jaar prioriteit? Wat is er gedaan, en met welk resultaat? Hoe vertaalt toezicht op individuele lozers zich naar de kwaliteit van het waterlichaam stroomafwaarts?</p>
+      <p class="mb-6 text-muted-foreground">Dat vraagt om meer dan een betere database. Het vraagt om een werkwijze waarbij risicoanalyse, planning en uitvoering met elkaar verbonden zijn — en waarbij elke stap navolgbaar is. Niet als bureaucratisch doel op zich, maar als voorwaarde om te kunnen sturen, verantwoording af te leggen en uiteindelijk resultaat te boeken.</p>
+      <p class="mb-6 text-muted-foreground">Overzicht is de voorwaarde voor actie. Gestructureerde uitvoering is de voorwaarde voor resultaat. Zonder beide blijft de opgave voor schoner water wat het nu is: urgent, erkend — en onvoldoende in beeld.</p>
+
+      <hr class="my-8" />
+      <p class="mb-6 text-muted-foreground italic">Dit artikel is gebaseerd op het rapport "Focus op industriële lozingen" van de Algemene Rekenkamer, gepubliceerd in maart 2026.</p>
+    `,
+  },
+  heroCaption: { en: "", nl: "" },
+  lead: { en: "", nl: "" },
+  quote: { en: "", nl: "" },
+  tipTitle: { en: "", nl: "" },
+  tipContent: { en: "", nl: "" },
+},
 ];
