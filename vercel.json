@@ -1,0 +1,237 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "echo \"Static site: nothing to build\"",
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/bronnenscan",
+      "destination": "/waterlichaam-bronnenanalyse/",
+      "permanent": true
+    },
+    {
+      "source": "/bronnenscan/",
+      "destination": "/waterlichaam-bronnenanalyse/",
+      "permanent": true
+    },
+    {
+      "source": "/en/bronnenscan",
+      "destination": "/en/waterbody-source-analysis/",
+      "permanent": true
+    },
+    {
+      "source": "/en/bronnenscan/",
+      "destination": "/en/waterbody-source-analysis/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/over/",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/over/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge",
+      "destination": "/kennis/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/",
+      "destination": "/kennis/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/1",
+      "destination": "/en/kennis/zzs/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/1/",
+      "destination": "/en/kennis/zzs/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/2",
+      "destination": "/en/kennis/indirecte-lozingen/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/2/",
+      "destination": "/en/kennis/indirecte-lozingen/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/3",
+      "destination": "/en/kennis/data-fundament/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/3/",
+      "destination": "/en/kennis/data-fundament/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/4",
+      "destination": "/en/kennis/lozingsvergunningen/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/4/",
+      "destination": "/en/kennis/lozingsvergunningen/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/5",
+      "destination": "/en/kennis/pfas/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/5/",
+      "destination": "/en/kennis/pfas/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/6",
+      "destination": "/kennis/rekenkamer/",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/6/",
+      "destination": "/kennis/rekenkamer/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policies",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policies/",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/voorwaarden/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/voorwaarden/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/data/waterbodies/2026-11-22/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/data/waterbodies/current.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/assets/data/world-dots.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-R6JthygXGBAUiF7Ztwd3HE/W3H2feF7NBITOlltgZQ0=' 'sha256-c3ESFo35N2aWn2t+AuWsXvyGbAitAjHCwY+vIxGJD8g=' 'sha256-cl9pKCxfn3N1BGU8P0pJdTCczG7ft+30Z6v2jThif2Y=' 'inline-speculation-rules'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; form-action 'self' mailto:; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/.well-known/security.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}

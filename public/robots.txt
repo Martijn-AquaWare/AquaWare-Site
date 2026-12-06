@@ -1,0 +1,5 @@
+# Every page of www.aquaware.nl may be read by search engines and AI search assistants.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.aquaware.nl/sitemap.xml
