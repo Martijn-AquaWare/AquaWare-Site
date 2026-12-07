@@ -220,7 +220,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-R6JthygXGBAUiF7Ztwd3HE/W3H2feF7NBITOlltgZQ0=' 'sha256-c3ESFo35N2aWn2t+AuWsXvyGbAitAjHCwY+vIxGJD8g=' 'sha256-cl9pKCxfn3N1BGU8P0pJdTCczG7ft+30Z6v2jThif2Y=' 'inline-speculation-rules'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; form-action 'self' mailto:; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-R6JthygXGBAUiF7Ztwd3HE/W3H2feF7NBITOlltgZQ0=' 'sha256-c3ESFo35N2aWn2t+AuWsXvyGbAitAjHCwY+vIxGJD8g=' 'sha256-cl9pKCxfn3N1BGU8P0pJdTCczG7ft+30Z6v2jThif2Y=' 'inline-speculation-rules'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.emailjs.com; worker-src 'self' blob:; manifest-src 'self'; form-action 'self' mailto:; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
         }
       ]
     },
